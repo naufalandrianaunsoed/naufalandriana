@@ -4,6 +4,6 @@
 -   **NIM:** H1H025065.
 -   **Asal:** Bekasi.
 
-## 🚀 Get to now me better
+## 🚀 Get to know me better
 
 follow me at instagram @opaanng__.
